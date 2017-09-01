@@ -1,5 +1,3 @@
-# Installation
-
 ## Preinstalled
 Although there are plans for it, there are currently no devices that come with the Roon Extension Manager preinstalled. If this changes you will read it here.
 
