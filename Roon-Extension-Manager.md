@@ -1,5 +1,3 @@
-# Roon Extension Manager
-
 ## Introduction
 With the release of Roon 1.3 (build 192) the Roon API became available to developers, they can use it for the development of Roon Extensions. The [1.3 Release Notes](https://community.roonlabs.com/t/roon-1-3-is-live/19239) state the following:
 
