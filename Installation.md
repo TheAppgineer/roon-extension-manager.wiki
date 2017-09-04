@@ -28,6 +28,7 @@ Follow these steps to run the Extension Manager as a systemd service:
   `sudo mv roon-extension-manager.service /etc/systemd/system/`
 
 - Reload systemd:
+
   `sudo systemctl daemon-reload`
 
 - Start the service, the Extension Manager should now show up in the Roon UI (Settings->Extensions):
