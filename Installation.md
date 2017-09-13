@@ -17,11 +17,15 @@ Follow these steps to run the Extension Manager as a systemd service:
 
   `npm install -g https://github.com/TheAppgineer/roon-extension-manager-updater.git`
 
-- Download this [shell script](https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/linux/roon-extension-manager.sh) and save it in the `lib/` subdirectory of the global installation directory you setup previously (e.g. ~/.RoonExtensions/lib).
+- Download this [shell script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/roon-extension-manager.sh) and save it in the `lib/` subdirectory of the global installation directory you setup previously (e.g. ~/.RoonExtensions/lib).
 
-- Download the [service file](https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/linux/roon-extension-manager.service) and change the paths in the `WorkingDirectory` and `ExecStart` field to the location of the shell script as setup in the previous step (use the absolute path here).
+- Set the execute permission for the shell script:
 
-- Change the `User` field to the user name you use to run the Extension Manager.
+  `chmod +x /path/to/file/roon-extension-manager.sh`
+
+- Download the [service file](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/roon-extension-manager.service) and change the paths in the `WorkingDirectory` and `ExecStart` field to the location of the shell script as setup in the previous step (use the absolute path here).
+
+- Change the `User` field to the user name you use to run the Extension Manager. Make sure that the service file and shell script can be accessed by this user.
 
 - Move the modified service file to the systemd location (check your distribution documentation for the right location):
 
