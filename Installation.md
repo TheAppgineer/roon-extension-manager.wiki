@@ -8,9 +8,27 @@ Windows installers, in both 32 bits and 64 bits, are available for download.
 https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
 
 ## Linux
+### Using the Install Script
+The Install Script performs a prerequisite check, installs the Extension Manager and sets up a systemd service. It has to be run with administrator privileges. If you run it as a normal user with sudo (recommended), the service will run as that user. Installation is done in the home directory of the user.
+
+The script is pretty basic and has limited error handling. It is used successfully on Fedora 24 and Arch Linux but should work an other distros as well.
+
+- Download the [Install Script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/setup.sh)
+
+- Set the execute permission for the Install Script:
+
+  `chmod +x /path/to/file/setup.sh`
+
+- Run the Install Script
+
+  `sudo /path/to/file/setup.sh`
+
+- Check the result. The Extension Manager should show up in Roon, it can be accessed via Settings->Extensions.
+
+### Manual Installation
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
 
-### Setting up a systemd service
+#### Setting up a systemd service
 Follow these steps to run the Extension Manager as a systemd service:
 
 - Install the updater via npm:
