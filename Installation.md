@@ -25,6 +25,9 @@ The script is pretty basic and has limited error handling. It is used successful
 
 - Check the result. The Extension Manager should show up in Roon, it can be accessed via Settings->Extensions.
 
+#### @ Roon Labs Community
+https://community.roonlabs.com/t/howto-install-roon-extension-manager-on-linux/37974
+
 ### Manual Installation
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
 
