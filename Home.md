@@ -46,7 +46,7 @@ Possible actions are:
 An image of the Settings screen:<br>
 <img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/roon-extension-manager.jpg" alt="Roon Extension Manager" width="500px"/>
 
-There is also a video you [YouTube](https://www.youtube.com/watch?v=iW1ZNlQr_so)
+There is also a video on [YouTube](https://www.youtube.com/watch?v=iW1ZNlQr_so)
 
 ### The Installation Packages
 To simplify installation there are installers available for Windows and there is an installation script for Linux. Manual installation is possible on Windows, Linux and Mac OS.
