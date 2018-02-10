@@ -29,10 +29,27 @@ The goal of the project is to make it (much) easier for developers to distribute
 The project consists out of multiple parts, the most important ones being:
 
 ### The Extension Repository
+The repository contains the community developed extensions. There are extensions for volume and source control on specific devices, extensions that add playback modes and extensions that expose Roon functionality via web interfaces. New extensions will be added when they arrive if the author agrees on inclusion.
 
 ### The Extension Manager
+The Extension Manager is a special extensions that allows for the installation of the extensions included in the repository. Via Settings->Extensions within Roon the repository can be viewed and an extension can be selected to perform a certain action on it.
+
+Possible actions are:
+
+* Install
+* Update
+* Uninstall
+* Start
+* Restart
+* Stop
+
+An image of the Settings screen:<br>
+<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/roon-extension-manager.jpg" alt="Roon Extension Manager" width="500px"/>
+
+There is also a video you [YouTube](https://www.youtube.com/watch?v=iW1ZNlQr_so)
 
 ### The Installation Packages
+To simplify installation there are installers available for Windows and there is an installation script for Linux. Manual installation is possible on Windows, Linux and Mac OS.
 
 ## Status
 The project is still in an early phase, and the developed software is in beta status, as is the Roon API it depends on (as stated above).
