@@ -31,18 +31,27 @@ https://community.roonlabs.com/t/howto-install-roon-extension-manager-on-linux/3
 ### Manual Installation
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
 
-#### Setting up a systemd service
-Follow these steps to run the Extension Manager as a systemd service:
+#### Setting up the updater
+- Change directory:
+
+  `cd ~/.RoonExtensions/lib`
 
 - Install the updater via npm:
 
   `npm install -g https://github.com/TheAppgineer/roon-extension-manager-updater.git`
 
-- Download this [shell script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/roon-extension-manager.sh) and save it in the `lib/` subdirectory of the global installation directory you setup previously (e.g. ~/.RoonExtensions/lib).
+- Download the shell script:
+
+  `curl -O https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/roon-extension-manager.sh`
 
 - Set the execute permission for the shell script:
 
-  `chmod +x /path/to/file/roon-extension-manager.sh`
+  `chmod +x roon-extension-manager.sh`
+
+#### Setting up a systemd service
+Follow these steps to run the Extension Manager as a systemd service:
+
+- Set up the [updater](#setting-up-the-updater)
 
 - Download the [service file](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/roon-extension-manager.service) and change the paths in the `WorkingDirectory` and `ExecStart` field to the location of the shell script as setup in the previous step (use the absolute path here).
 
@@ -68,5 +77,30 @@ Follow these steps to run the Extension Manager as a systemd service:
 
   `systemctl status roon-extension-manager`
 
-## MAC
-Follow the instructions in the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
+## macOS
+Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
+
+### Auto starting at login using Automator
+- Set up the [updater](#setting-up-the-updater)
+
+- Launch Automator
+
+- Select `New Document`
+
+- Choose document type `Application`
+
+- Scroll down the list of available Actions and double click `Run Shell Script`
+
+- Paste into text input window:
+  ```
+  export PATH=/usr/local/bin/:$PATH
+  cd ~/.RoonExtensions/lib
+  while true; do ./roon-extension-manager.sh; done
+  ```
+- Save
+
+- Open `System Preferences` -> `Users & Groups` and select your user.
+
+- Click `Login Items`, click + and navigate to where your new application is saved.
+
+    
