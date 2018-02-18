@@ -2,7 +2,15 @@
 Although there are plans for it, there are currently no devices that come with the Roon Extension Manager preinstalled. If this changes you will read it here.
 
 ## Windows
-Windows installers, in both 32 bits and 64 bits, are available for download.
+Windows installers, in both 32 bits and 64 bits, can be downloaded from the [latest releases](https://github.com/TheAppgineer/roon-extension-manager-packaging/releases/latest) page. Please also read the information below the download links.
+
+The provided installer installs the Roon Extension Manager as a Windows service. Once running, you can install and uninstall extensions from within the Roon UI. Select Settings->Extensions from the "hamburger menu" in the upper left corner and select the Extension Manager.
+
+The service takes care that the Extension Manager starts when Windows starts, it is not necessary to login for the service to run.
+
+Run the installer as administrator, this is required for setting-up the service.
+
+There is a video of the installation process on [YouTube](https://youtu.be/BwY8TQMlLT4)
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
@@ -24,6 +32,8 @@ The script is pretty basic and has limited error handling. It is used successful
   `sudo /path/to/file/setup.sh`
 
 - Check the result. The Extension Manager should show up in Roon, it can be accessed via Settings->Extensions.
+
+For those who want to install on DietPi; There are detailed instructions on the <a href="https://github.com/pluggemi/roon-web-controller/wiki/Diet-Pi-Installation-Extension-Manager" target="_blank">Roon Web Controller Wiki</a>. If you don't have a display you can skip the Web Controller Client part.
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-roon-extension-manager-on-linux/37974
