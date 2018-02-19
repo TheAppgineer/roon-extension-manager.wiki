@@ -12,6 +12,19 @@ Run the installer as administrator, this is required for setting-up the service.
 
 There is a video of the installation process on [YouTube](https://youtu.be/BwY8TQMlLT4)
 
+### Uninstall / Prepare for Re-install
+To uninstall the Extension Manager or prepare for a re-install, take the following steps:
+
+- Type `services` in the Windows search bar and open the Services application
+- Select the Roon Extension Manager in the list and stop it
+- Type `cmd` in the Windows search bar, right click the Command Prompt application and select Run as administrator.
+- Answer the allow changes prompt with Yes
+- Uninstall the service by entering: `sc delete roon-extension-manager`
+- Type `uninstall a program` in the Windows search bar and select Uninstall a program
+- Uninstall Node.js and Git
+- Type `%appData%` in the Windows search bar and press Enter
+- Delete the RoonExtensions folder
+
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
 
