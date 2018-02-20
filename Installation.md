@@ -24,6 +24,7 @@ To uninstall the Extension Manager or prepare for a re-install, take the followi
 - Uninstall Node.js and Git
 - Type `%appData%` in the Windows search bar and press Enter
 - Delete the RoonExtensions folder
+- Delete the npm-cache folder
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
