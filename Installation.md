@@ -111,6 +111,10 @@ Follow these steps to run the Extension Manager as a systemd service:
 
   `systemctl status roon-extension-manager`
 
+## Docker
+#### @ Roon Labs Community
+https://community.roonlabs.com/t/docker-image-for-roon-extension-manager/44456
+
 ## macOS
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
 
