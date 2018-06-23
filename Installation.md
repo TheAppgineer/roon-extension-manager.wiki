@@ -2,6 +2,7 @@
 Although there are plans for it, there are currently no devices that come with the Roon Extension Manager preinstalled. If this changes you will read it here.
 
 ## Windows
+### Install
 Windows installers, in both 32 bits and 64 bits, can be downloaded from the [latest releases](https://github.com/TheAppgineer/roon-extension-manager-packaging/releases/latest) page. Please also read the information below the download links.
 
 The provided installer installs the Roon Extension Manager as a Windows service. Once running, you can install and uninstall extensions from within the Roon UI. Select Settings->Extensions from the "hamburger menu" in the upper left corner and select the Extension Manager.
@@ -33,22 +34,33 @@ To uninstall the Extension Manager or prepare for a re-install, take the followi
 https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
 
 ## Linux
-### Using the Install Script
-The Install Script performs a prerequisite check, installs the Extension Manager and sets up a systemd service. It has to be run with administrator privileges. If you run it as a normal user with sudo (recommended), the service will run as that user. Installation is done in the home directory of the user.
+### Install
+The Setup Script performs a prerequisite check, installs the Extension Manager and sets up a systemd service. It has to be run with administrator privileges. If you run it as a normal user with sudo (recommended), the service will run as that user. Installation is done in the home directory of the user.
 
-The script is pretty basic and has limited error handling. It is used successfully on Fedora 24 and Arch Linux but should work an other distros as well.
+The script is pretty basic and has limited error handling. It is used successfully on Fedora 24, Arch Linux and DietPi but should work an other distros as well.
 
-- Download the [Install Script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/setup.sh)
+- Download the [Setup Script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/setup.sh)
 
-- Set the execute permission for the Install Script:
+- Set the execute permission for the Setup Script:
 
   `chmod +x /path/to/file/setup.sh`
 
-- Run the Install Script
+- Run the Setup Script
 
   `sudo /path/to/file/setup.sh`
 
 - Check the result. The Extension Manager should show up in Roon, it can be accessed via Settings->Extensions.
+
+### Uninstall
+- Download the [Setup Script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/setup.sh)
+
+- Set the execute permission for the Setup Script:
+
+  `chmod +x /path/to/file/setup.sh`
+
+- Run the Setup Script with the `--uninstall` option
+
+  `sudo /path/to/file/setup.sh --uninstall`
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-roon-extension-manager-on-linux/37974
