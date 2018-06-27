@@ -1,3 +1,13 @@
+The Roon Extension Manager can be installed on a variety of platforms, this page contains detailed installation instructions for:
+
+* [Windows](#windows)
+* [Linux](#linux)
+* [Docker](#docker)
+* [macOS](#macos)
+
+The figure below shows instances of the Roon Extension Manager running on different platforms:
+<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/rem-instances.png" alt="Instances" width="650px"/>
+
 ## Preinstalled
 Although there are plans for it, there are currently no devices that come with the Roon Extension Manager preinstalled. If this changes you will read it here.
 
