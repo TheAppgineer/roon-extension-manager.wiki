@@ -1,15 +1,25 @@
 The Roon Extension Manager can be installed on a variety of platforms, this page contains detailed installation instructions for:
 
+* [Ready-to-Go integrations](#ready-to-go-integrations)
 * [Windows](#windows)
 * [Linux](#linux)
 * [Docker](#docker)
 * [macOS](#macos)
 
+After installation the Extension Manager should show up in Roon, it can be accessed via Settings&rightarrow;Extensions.
+
 The figure below shows instances of the Roon Extension Manager running on different platforms:
 <img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/rem-instances.png" alt="Instances" width="650px"/>
 
-## Preinstalled
-Although there are plans for it, there are currently no devices that come with the Roon Extension Manager preinstalled. If this changes you will read it here.
+## Ready-to-Go Integrations
+Some devices and distributions come with the Roon Extension Manager already included, for these it is just a matter of enabling it and you are ready to go. The applicable products are:
+
+### [DietPi](https://dietpi.com/) (&ge; v6.10)
+Installation can be performed via the `dietpi-software` installer, the Extension Manager can be found in the 'Media Systems' group within 'Software Optimized'.
+
+Alternatively, you can install from the command line:
+
+    dietpi-software install 86
 
 ## Windows
 ### Install
@@ -59,8 +69,6 @@ The script is pretty basic and has limited error handling. It is used successful
 
   `sudo /path/to/file/setup.sh`
 
-- Check the result. The Extension Manager should show up in Roon, it can be accessed via Settings->Extensions.
-
 ### Uninstall
 - Download the [Setup Script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/setup.sh)
 
@@ -77,9 +85,6 @@ https://community.roonlabs.com/t/howto-install-roon-extension-manager-on-linux/3
 
 ### Device / Distribution specific instructions
 For some devices and distributions there are detailed instructions for installation. If you happen to use one of these, you should check this out.
-
-#### DietPi
-For DietPi; There are detailed instructions on the [Roon Web Controller Wiki](https://github.com/pluggemi/roon-web-controller/wiki/Diet-Pi-Installation-Extension-Manager). If you don't have a display you can skip the Web Controller Client part.
 
 #### QNAP
 For QNAP devices; There are detailed instructions in this [Roon Community Post](https://community.roonlabs.com/t/how-to-install-roon-extension-manager-on-qnap/39031).
