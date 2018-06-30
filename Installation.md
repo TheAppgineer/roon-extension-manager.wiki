@@ -1,6 +1,6 @@
 The Roon Extension Manager can be installed on a variety of platforms, this page contains detailed installation instructions for:
 
-* [Ready-to-Go integrations](#ready-to-go-integrations)
+* [Ready-to-Go Integrations](#ready-to-go-integrations)
 * [Windows](#windows)
 * [Linux](#linux)
 * [Docker](#docker)
@@ -83,12 +83,6 @@ The script is pretty basic and has limited error handling. It is used successful
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-roon-extension-manager-on-linux/37974
 
-### Device / Distribution specific instructions
-For some devices and distributions there are detailed instructions for installation. If you happen to use one of these, you should check this out.
-
-#### QNAP
-For QNAP devices; There are detailed instructions in this [Roon Community Post](https://community.roonlabs.com/t/how-to-install-roon-extension-manager-on-qnap/39031).
-
 ### Manual Installation
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
 
@@ -139,6 +133,10 @@ Follow these steps to run the Extension Manager as a systemd service:
   `systemctl status roon-extension-manager`
 
 ## Docker
+Docker containers can be run on the more powerful Synology or QNAP devices or on a PC or Mac by installing the [Docker Community Edition](https://www.docker.com/community-edition).
+
+The Docker image can be found on [DockerHub](https://hub.docker.com/r/theappgineer/roon-extension-manager), setup instructions are there as well.
+
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/docker-image-for-roon-extension-manager/44456
 
