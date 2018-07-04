@@ -21,6 +21,8 @@ Alternatively, you can install from the command line:
 
     dietpi-software install 86
 
+<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/dietpi.png" alt="DietPi Installation"/>
+
 ## Windows
 ### Install
 Windows installers, in both 32 bits and 64 bits, can be downloaded from the [latest releases](https://github.com/TheAppgineer/roon-extension-manager-packaging/releases/latest) page. Please also read the information below the download links.
