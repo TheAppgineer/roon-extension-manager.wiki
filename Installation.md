@@ -54,6 +54,7 @@ To uninstall the Extension Manager or prepare for a re-install, take the followi
 - Type `env` in the Windows search bar and select Edit the system environment variables
 - Select the Environment Variables... button
 - Select NPM_CONFIG_PREFIX in the System variables section and press Delete
+- Restart the system
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
