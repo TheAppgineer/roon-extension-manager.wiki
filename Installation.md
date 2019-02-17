@@ -143,12 +143,15 @@ Follow these steps to run the Extension Manager as a systemd service:
   `systemctl status roon-extension-manager`
 
 ## Docker
-Docker containers can be run on the more powerful Synology or QNAP devices or on a PC or Mac by installing the [Docker Community Edition](https://www.docker.com/community-edition).
+Docker containers can be run on the more powerful Synology or QNAP devices, on a Linux PC by installing the [Docker Community Edition](https://www.docker.com/community-edition), or on an ARM Single Board Computer (e.g. Raspberry Pi 2) running Raspbian or DietPi.
 
 The Docker image can be found on [DockerHub](https://hub.docker.com/r/theappgineer/roon-extension-manager), setup instructions are there as well.
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/docker-image-for-roon-extension-manager/44456
+
+Synology specifics: https://community.roonlabs.com/t/docker-image-for-roon-extension-manager/44456/6<br>
+QNAP specifics: https://community.roonlabs.com/t/extension-manager-dissapearing/50596/2
 
 ## macOS
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
