@@ -3,9 +3,9 @@ The Roon Extension Manager can be installed on a variety of platforms, this page
 <br>
 
 [<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/dietpi-logo.jpg" alt="DietPi Logo" width="80px"/>](#dietpi--v610)&ensp;&ensp;&ensp;&ensp;
-[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/windows10-logo.png" alt="Windows 10 Logo" width="80px"/>](#windows)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/linux-logo.png" alt="Linux Logo" width="80px"/>](#linux)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/docker-logo.png" alt="Docker Logo" width="80px"/>](#docker)&ensp;&ensp;&ensp;&ensp;
+[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/windows10-logo.png" alt="Windows 10 Logo" width="80px"/>](#windows)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/macosx-logo.png" alt="macOS X Logo" width="80px"/>](#macos)
 
 <br>
@@ -30,41 +30,9 @@ Alternatively, you can install from the command line:
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/roon-extension-manager-now-included-in-dietpi-v6-10/45514
 
-## Windows
-### Install
-Windows installers, in both 32 bits and 64 bits, can be downloaded from the [latest releases](https://github.com/TheAppgineer/roon-extension-manager-packaging/releases/latest) page. Please also read the information below the download links.
-
-The provided installer installs the Roon Extension Manager as a Windows service. Once running, you can install and uninstall extensions from within the Roon UI. Select Settings&rightarrow;Extensions from the "hamburger menu" in the upper left corner and select the Extension Manager.
-
-The service takes care that the Extension Manager starts when Windows starts, it is not necessary to login for the service to run.
-
-Run the installer as administrator, this is required for setting-up the service.
-
-There is a video of the installation process on [YouTube](https://youtu.be/BwY8TQMlLT4)
-
-### Uninstall / Prepare for Re-install
-To uninstall the Extension Manager or prepare for a re-install, take the following steps:
-
-- Type `services` in the Windows search bar and open the Services application
-- Select the Roon Extension Manager in the list and stop it
-- Type `cmd` in the Windows search bar, right click the Command Prompt application and select Run as administrator.
-- Answer the allow changes prompt with Yes
-- Uninstall the service by entering: `sc delete roon-extension-manager`
-- Type `uninstall a program` in the Windows search bar and select Uninstall a program
-- Uninstall Node.js and Git
-- Type `%appData%` in the Windows search bar and press Enter
-- Delete the RoonExtensions folder
-- Delete the npm-cache folder
-- Type `env` in the Windows search bar and select Edit the system environment variables
-- Select the Environment Variables... button
-- Select NPM_CONFIG_PREFIX in the System variables section and press Delete
-- Restart the system
-
-#### @ Roon Labs Community
-https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
-
 ## Linux
-### Install
+### Using the Setup Script (Recommended)
+#### Install
 The Setup Script performs a prerequisite check, installs the Extension Manager and sets up a systemd service. It has to be run with administrator privileges. If you run it as a normal user with sudo (recommended), the service will run as that user. Installation is done in the home directory of the user.
 
 The script is pretty basic and has limited error handling. It is used successfully on Fedora, Arch Linux and DietPi but should work an other distros as well.
@@ -79,7 +47,7 @@ The script is pretty basic and has limited error handling. It is used successful
 
   `sudo /path/to/file/setup.sh`
 
-### Uninstall
+#### Uninstall
 - Download the [Setup Script](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager-packaging/master/linux/setup.sh)
 
 - Set the execute permission for the Setup Script:
@@ -152,6 +120,39 @@ https://community.roonlabs.com/t/docker-image-for-roon-extension-manager/44456
 
 Synology specifics: https://community.roonlabs.com/t/docker-image-for-roon-extension-manager/44456/6<br>
 QNAP specifics: https://community.roonlabs.com/t/extension-manager-dissapearing/50596/2
+
+## Windows
+### Install
+Windows installers, in both 32 bits and 64 bits, can be downloaded from the [latest releases](https://github.com/TheAppgineer/roon-extension-manager-packaging/releases/latest) page. Please also read the information below the download links.
+
+The provided installer installs the Roon Extension Manager as a Windows service. Once running, you can install and uninstall extensions from within the Roon UI. Select Settings&rightarrow;Extensions from the "hamburger menu" in the upper left corner and select the Extension Manager.
+
+The service takes care that the Extension Manager starts when Windows starts, it is not necessary to login for the service to run.
+
+Run the installer as administrator, this is required for setting-up the service.
+
+There is a video of the installation process on [YouTube](https://youtu.be/BwY8TQMlLT4)
+
+### Uninstall / Prepare for Re-install
+To uninstall the Extension Manager or prepare for a re-install, take the following steps:
+
+- Type `services` in the Windows search bar and open the Services application
+- Select the Roon Extension Manager in the list and stop it
+- Type `cmd` in the Windows search bar, right click the Command Prompt application and select Run as administrator.
+- Answer the allow changes prompt with Yes
+- Uninstall the service by entering: `sc delete roon-extension-manager`
+- Type `uninstall a program` in the Windows search bar and select Uninstall a program
+- Uninstall Node.js and Git
+- Type `%appData%` in the Windows search bar and press Enter
+- Delete the RoonExtensions folder
+- Delete the npm-cache folder
+- Type `env` in the Windows search bar and select Edit the system environment variables
+- Select the Environment Variables... button
+- Select NPM_CONFIG_PREFIX in the System variables section and press Delete
+- Restart the system
+
+#### @ Roon Labs Community
+https://community.roonlabs.com/t/howto-install-extensions-on-windows-in-three-easy-steps/29783
 
 ## macOS
 Follow the generic installation instructions of the [README](https://github.com/TheAppgineer/roon-extension-manager/blob/master/README.md) file.
