@@ -24,8 +24,10 @@ Not all extensions are included in the Extension Repository. The table below lis
 
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
+|CEC Controller|Benjamin Bellamy|Roon CEC Controller Extension|[Roon Labs Community](https://community.roonlabs.com/t/roon-cec-controller-extension/51677)<br>[GitHub](https://github.com/benjaminbellamy/roon-cec-controller-extension)
 |Deep&nbsp;Harmony|Khazul|A Roon Extension for Logitech Harmony|[Roon&nbsp;Labs&nbsp;Community](https://community.roonlabs.com/t/roon-extension-deep-harmony-rich-feature-set-for-logitech-harmony/47769)<br>[GitHub](https://github.com/Khazul/roon-extension-deep-harmony-release)|
 |Discord Rich Presence|James&nbsp;Conway|Roon Extension to show in Discord Rich Presence what you are listening to|[Github](https://github.com/jamesxsc/roon-discord-rp)
 |HTTP API|St0g1e|HTTP Calls for Roon APIs|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-http-apis/24939)<br>[GitHub](https://github.com/st0g1e/roon-extension-http-api)|
+|Keyboard Remote|Martin Maisey|Roon Extension to control playback based on key presses|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-keyboard-remote/30228)<br>[GitHub](https://github.com/mjmaisey/roon-extension-keyboard-remote)
 |Onkyo/Pioneer AVR|marcelveldt|Roon extension for source and volume control of Onkyo and Pioneer receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-onkyo-pioneer-av-receiver-volume-control/36800)<br>[GitHub](https://github.com/marcelveldt/roon-extension-onkyo)|
 |Yamaha AVR|statesofpop|A Roon extension to control Yamaha AV receivers|[GitHub](https://github.com/statesofpop/roon-yamaha)
