@@ -29,10 +29,10 @@ The goal of the project is to make it (much) easier for developers to distribute
 The project consists out of multiple parts, the most important ones being:
 
 ### The Extension Repository
-The repository contains the community developed extensions. There are extensions for volume and source control on specific devices, extensions that add playback modes and extensions that expose Roon functionality via web interfaces. New extensions will be added when they arrive if the author agrees on inclusion.
+The [repository](https://github.com/TheAppgineer/roon-extension-manager/wiki/Extension-Repository) contains the community developed extensions. There are extensions for volume and source control on specific devices, extensions that add playback modes and extensions that expose Roon functionality via web interfaces. New extensions will be added when they arrive, if the author agrees on inclusion.
 
 ### The Extension Manager
-The Extension Manager is a special extensions that allows for the installation of the extensions included in the repository. Via Settings&rightarrow;Extensions within Roon the repository can be viewed and an extension can be selected to perform a certain action on it.
+The Extension Manager is a special extension that allows for the installation of the extensions included in the repository. Via Settings&rightarrow;Extensions within Roon the repository can be viewed and an extension can be selected to perform a certain action on it.
 
 Possible actions are:
 
@@ -54,7 +54,7 @@ To simplify [installation](https://github.com/TheAppgineer/roon-extension-manage
 ## Status
 The project is in active development for quite some time (June 2017) but the developed software is still in beta status, as is the Roon API it depends on (as stated above).
 
-This doesn't mean that it is not usable, it surely is. Developers submitted their extensions to the repository and the number of users that are running the manager and other extensions with good results keeps on growing. The release of the different installers definitely had a positive impact on the usability. Simplifying installation remains an important focus points.
+This doesn't mean that it is not usable, it surely is. Developers submitted their extensions to the repository and the number of users that are running the manager and other extensions with good results keeps on growing. The release of the different installers definitely had a positive impact on the usability. Simplifying installation remains an important focus point.
 
 ## @ Roon Labs Community
 https://community.roonlabs.com/c/tinkering/roonapi
