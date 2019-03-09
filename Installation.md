@@ -25,6 +25,12 @@ Alternatively, you can install from the command line:
 
     dietpi-software install 86
 
+The full set of extensions becomes available by also installing Docker:
+
+    dietpi-software install 86 162
+
+An installation video is available on [YouTube](https://www.youtube.com/watch?v=vcRn0NqZ_QI)
+
 <img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/dietpi.png" alt="DietPi Installation"/>
 
 #### @ Roon Labs Community
