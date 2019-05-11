@@ -2,18 +2,19 @@ The Roon Extension Manager can be installed on a variety of platforms, this page
 
 <br>
 
-[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/dietpi-logo.jpg" alt="DietPi Logo" width="80px"/>](#dietpi--v610)&ensp;&ensp;&ensp;&ensp;
-[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/linux-logo.png" alt="Linux Logo" width="80px"/>](#linux)&ensp;&ensp;&ensp;&ensp;
-[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/docker-logo.png" alt="Docker Logo" width="80px"/>](#docker)&ensp;&ensp;&ensp;&ensp;
-[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/windows10-logo.png" alt="Windows 10 Logo" width="80px"/>](#windows)&ensp;&ensp;&ensp;&ensp;
-[<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/macosx-logo.png" alt="macOS X Logo" width="80px"/>](#macos)
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-logo.jpg" alt="DietPi Logo" width="80px"/>](#dietpi--v610)&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/sgc-logo.png" alt="Small Green Computer Logo" width="80px"/>](#sonictransporter-sonicorbiter-os--27)&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/linux-logo.png" alt="Linux Logo" width="80px"/>](#linux)&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/docker-logo.png" alt="Docker Logo" width="80px"/>](#docker)&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/windows10-logo.png" alt="Windows 10 Logo" width="80px"/>](#windows)&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/macosx-logo.png" alt="macOS X Logo" width="80px"/>](#macos)
 
 <br>
 
 After installation the Extension Manager should show up in Roon, it can be accessed via Settings&rightarrow;Extensions.
 
 The figure below shows instances of the Roon Extension Manager running on different platforms:
-<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/rem-instances.png" alt="Instances" width="650px"/>
+<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rem-instances.png" alt="Instances" width="650px"/>
 
 ## Ready-to-Go Integrations
 Some devices and distributions come with the Roon Extension Manager already included, for these it is just a matter of enabling it and you are ready to go. The applicable products are:
@@ -31,10 +32,15 @@ The full set of extensions becomes available by also installing Docker:
 
 An installation video is available on [YouTube](https://www.youtube.com/watch?v=vcRn0NqZ_QI)
 
-<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/dietpi.png" alt="DietPi Installation"/>
+<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi.png" alt="DietPi Installation"/>
 
 #### @ Roon Labs Community
 https://community.roonlabs.com/t/roon-extension-manager-now-included-in-dietpi-v6-10/45514
+
+### [sonicTransporter](https://sonictransporter.com) (Sonicorbiter OS &ge; 2.7)
+Installation can be performed via the software manager icon in the web interface. Select Available Apps and click on Roon Extension Manager.
+
+<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rem-on-sonictransporter.png" alt="sonicTransporter Installation" width="700px"/>
 
 ## Linux
 ### Using the Setup Script (Recommended)
