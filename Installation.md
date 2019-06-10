@@ -42,6 +42,9 @@ Installation can be performed via the software manager icon in the web interface
 
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rem-on-sonictransporter.png" alt="sonicTransporter Installation" width="700px"/>
 
+#### @ Roon Labs Community
+https://community.roonlabs.com/t/roon-extension-manager-on-sonictransporter/69933
+
 ## Linux
 ### Using the Setup Script (Recommended)
 #### Install
