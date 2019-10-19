@@ -1,6 +1,63 @@
 This page lists Do It Yourself projects based on Roon extensions.
 
 ## Roon CD Player/Ripper
+This project describes how to create a CD Player/Ripper that you can control via Roon. It uses the Roon Extension Manager in combination with the CD Player and CD Ripper extension. The platform used is a Raspberry Pi running DietPi.
 
-#### @ Roon Labs Community
-https://community.roonlabs.com/t/diy-roon-cd-player-ripper/78440
+### Required Parts
+* Raspberry PI 2 or later
+* Micro SD card (4 GB or greater)
+* CD-ROM or DVD-ROM drive, can be a USB, IDE or SATA type (hereafter called optical drive)
+* IDE/SATA to USB converter (only if the drive isn’t USB)
+
+_Note: Although this guide assumes that a Raspberry Pi is used, other Single Board Computers that are supported by DietPi should work as well._
+
+### Step 1: Install DietPi
+* Download and Install [Balena Etcher](https://www.balena.io/etcher/), it is available for Windows, Mac and Linux
+* Download the [DietPi for Raspberry Pi image](https://dietpi.com/downloads/images/DietPi_RPi-ARMv6-Buster.7z) and extract the `DietPi_vx.xx.img` file
+* Start Etcher, select the DietPi image file, select your SD card as target, and Flash!
+* Plug the SD card into your Raspberry Pi and turn it on
+* Let it do its thing till you get the login prompt
+* Login with the username `root` and the password `dietpi`
+* Follow further instructions
+
+_Note: The official DietPi installation guide can be found [here](https://dietpi.com/phpbb/viewtopic.php?p=9#p9)_
+
+### Step 2: Install the Extension Manager and Docker
+Once you are logged in you are ready to install the Extension Manager and Docker. The instructions for this step are in the [DietPi section of the Installation page](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation#dietpi--v610).
+
+### Step 3: Connect the optical drive to the Raspberry Pi
+Now we have to determine some drive properties that are required during the installation of the extensions (step 4 and 5). Login to DietPi and connect the USB lead (using any optional adapter) of the optical drive to a USB port of the Raspberry Pi.
+
+#### Get the Optical Drive Path
+Enter the command `dmesg` and search for the drive identifier somewhere at the end of the command output. There should be a line that contains "Attached scsi CD-ROM" followed by the identifier we are looking fore. Below is some example output and for this case the identifier is `sr0`.
+
+Example output:
+```
+[ 536.436467] usb-storage 1-1.5:2.0: USB Mass Storage device detected
+[ 536.446432] scsi host0: usb-storage 1-1.5:2.0
+[ 537.594871] scsi 0:0:0:0: Attached scsi generic sg0 type 5
+[ 537.616164] sr 0:0:0:0: [sr0] scsi3-mmc drive: 32x/32x writer cd/rw xa/form2 cdda tray
+[ 537.616173] cdrom: Uniform CD-ROM driver Revision: 3.20
+[ 537.616506] sr 0:0:0:0: Attached scsi CD-ROM sr0
+```
+
+Now **write down your Optical Drive Path**, this is constructed as follows:
+
+    /dev/<identifier>
+
+Replace the `<identifier>` part with the identifier you found in the `dmesg` output. So the drive path for the example output is `/dev/sr0`.
+
+#### Get the cdrom group ID
+Next step is to get the `cdrom` group ID on the Raspberry Pi, you get this by entering the `getent group cdrom` command. <br>**Write down the number that is at the end of the output line** between the colons (probably 24).
+
+### Step 4: Install the CD Player extension
+Follow the instructions in the first post of the [CD Player thread](https://community.roonlabs.com/t/roon-extension-cd-player/75941), supply the found Optical Drive Path and cdrom group ID (see step 3) in the Docker Install Options during the installation.
+
+### Step 5: Install the CD Ripper extension
+Follow the instructions in the first post of the [CD Ripper thread](https://community.roonlabs.com/t/roon-extension-cd-ripper/66590), supply the found Optical Drive Path (see step 3) in the Docker Install Options during the installation.
+
+### Step 6: Enjoy!
+You should now be able to Play and Rip CDs directly from the Roon interface.
+
+### Step 7: Share @ Roon Labs Community
+Share your achievements (preferably with a picture of your setup) in the [CD Player/Ripper thread](https://community.roonlabs.com/t/diy-roon-cd-player-ripper/78440) on the Roon Labs Community forum.
