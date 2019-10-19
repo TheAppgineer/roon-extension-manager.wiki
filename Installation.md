@@ -20,17 +20,15 @@ The figure below shows instances of the Roon Extension Manager running on differ
 Some devices and distributions come with the Roon Extension Manager already included, for these it is just a matter of enabling it and you are ready to go. The applicable products are:
 
 ### [DietPi](https://dietpi.com/) (&ge; v6.10)
-Installation can be performed via the `dietpi-software` installer, the Extension Manager can be found in the 'Media Systems' group within 'Software Optimized'.
+Installation can be performed via the `dietpi-software` installer. The Extension Manager can be found in the 'Media Systems' group within 'Software Optimized'. It is strongly advised to also install Docker, which can be found in the 'System Security' group within 'Software Optimized'.
 
 Alternatively, you can install from the command line:
 
-    dietpi-software install 86
-
-The full set of extensions becomes available by also installing Docker:
-
     dietpi-software install 86 162
 
-An installation video is available on [YouTube](https://www.youtube.com/watch?v=vcRn0NqZ_QI)
+_Tip: Also install Docker to ensure that the full set of extensions becomes available._
+
+_Tip: An installation video is available on [YouTube](https://www.youtube.com/watch?v=vcRn0NqZ_QI)_
 
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi.png" alt="DietPi Installation"/>
 
