@@ -6,3 +6,4 @@
 ## [Repository](https://github.com/TheAppgineer/roon-extension-manager/wiki/Extension-Repository)
 ## [Installation](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation)
 ## [Development](https://github.com/TheAppgineer/roon-extension-manager/wiki/Development)
+## [DIY Projects](https://github.com/TheAppgineer/roon-extension-manager/wiki/DIY-Projects)
