@@ -17,13 +17,18 @@ _Note: Although this guide assumes that a Raspberry Pi is used, other Single Boa
 * Start Etcher, select the DietPi image file, select your SD card as target, and Flash!
 * Plug the SD card into your Raspberry Pi and turn it on
 * Let it do its thing till you get the login prompt
-* Login with the username `root` and the password `dietpi`
-* Follow further instructions
 
 _Note: The official DietPi installation guide can be found [here](https://dietpi.com/phpbb/viewtopic.php?p=9#p9)_
 
+_Note: You can also run DietPi in a Virtual Machine on your PC. Read the [VM Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/VM-Setup-Instructions)_
+
 ### Step 2: Install the Extension Manager and Docker
-Once you are logged in you are ready to install the Extension Manager and Docker. The instructions for this step are in the [DietPi section of the Installation page](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation#dietpi--v610).
+* Login with the username `root` and the password `dietpi`
+* Follow further instructions till you reach the software menu
+* Select the 'Software Optimized' category, move down the list and select the Extension Manager (86) in the 'Media Systems' group (select by pressing space-bar), move down further and also select Docker (162) in the 'System Security' group'.
+* Press Tab to highlight `OK` and press Enter to go back to the previous menu
+* Move down to the Install option and press Enter
+* After the installation is finished you select `OK` to reboot
 
 ### Step 3: Connect the optical drive to the Raspberry Pi
 Now we have to determine some drive properties that are required during the installation of the extensions (step 4 and 5). Login to DietPi and connect the USB lead (using any optional adapter) of the optical drive to a USB port of the Raspberry Pi.
