@@ -25,7 +25,7 @@ _Entries marked with * require Docker for Linux_
 ### Remote Control
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
-|Deep&nbsp;Harmony*|Khazul|A Roon Extension for Logitech Harmony|[Roon&nbsp;Labs&nbsp;Community](https://community.roonlabs.com/t/roon-extension-deep-harmony-rich-feature-set-for-logitech-harmony/47769)<br>[GitHub](https://github.com/Khazul/roon-extension-deep-harmony-release)<br>[Docker Hub](https://hub.docker.com/r/khazul/roon-extension-deep-harmony)|
+|Deep&nbsp;Harmony*|Khazul|A Roon Extension for Logitech Harmony|[Roon&nbsp;Labs Community](https://community.roonlabs.com/t/roon-extension-deep-harmony-rich-feature-set-for-logitech-harmony/47769)<br>[GitHub](https://github.com/Khazul/roon-extension-deep-harmony-release)<br>[Docker Hub](https://hub.docker.com/r/khazul/roon-extension-deep-harmony)|
 |Griffin Powermate*|Roon Labs, LLC|Griffin Powermate USB controller|[GitHub](https://github.com/RoonLabs/roon-extension-powermate)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-powermate)|
 |iPort Surface Mount with Buttons|Roon&nbsp;Labs, LLC|Roon Extension to let the iPort Surface Mount with Buttons control Roon|[GitHub](https://github.com/RoonLabs/roon-extension-iport-sm-buttons)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-iport-sm-buttons)|
 |Logitech Harmony|Doc Bobo|Roon Source Control Extension to control Logitech Harmony activities|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-logitech-harmony/26732)<br>[GitHub](https://github.com/docbobo/roon-extension-harmony)|
