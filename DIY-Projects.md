@@ -61,6 +61,23 @@ Follow the instructions in the first post of the [CD Player thread](https://comm
 ### Step 5: Install the CD Ripper extension
 Follow the instructions in the first post of the [CD Ripper thread](https://community.roonlabs.com/t/roon-extension-cd-ripper/66590), supply the found Optical Drive Path (see step 3) in the Docker Install Options during the installation.
 
+#### (Optional) Setup Auto Rip (version &ge; 0.4.0)
+To setup the Auto Rip feature the udev system of the Linux host has to be configured. The command used to do this depends on how the Extension Manager was installed. For the DietPi setup and other Linux systems that used the `setup.sh` script for installation the required command is:
+
+    echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `npm config get prefix`/lib/binds/roon-extension-cd-ripper/root/inserted' ${USER}\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
+
+If the Roon Extension Manager is running in a Docker container then the required command is:
+
+    echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `docker volume inspect -f {{.Mountpoint}} roon-extensions`/binds/roon-extension-cd-ripper/root/inserted' ${USER}\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
+
+Copy over the full command and run it in a terminal window on the Linux system, run it for the same user that was used for the Extension Manager installation (i.e. `root` for DietPi).
+
+Then use the following to activate the rule:
+
+    sudo udevadm control --reload-rules && udevadm trigger
+
+After inserting a CD into the drive and opening the Global Settings of the CD Ripper extension you should see the Auto Rip setting that can then be Enabled. The next time a CD is inserted Auto Rip will start.
+
 ### Step 6: Enjoy!
 You should now be able to Play and Rip CDs directly from the Roon interface.
 
