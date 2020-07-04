@@ -66,11 +66,11 @@ To setup the Auto Rip feature the udev system of the Linux host has to be config
 
     echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `npm config get prefix`/lib/binds/roon-extension-cd-ripper/root/inserted' ${USER}\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
 
+Copy over the full command and run it in a terminal window on the Linux system, run it for the same user that was used during the Extension Manager installation (i.e. `root` for DietPi).
+
 If the Roon Extension Manager is running in a Docker container then the required command is:
 
-    echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `docker volume inspect -f {{.Mountpoint}} roon-extensions`/binds/roon-extension-cd-ripper/root/inserted' ${USER}\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
-
-Copy over the full command and run it in a terminal window on the Linux system, run it for the same user that was used for the Extension Manager installation (i.e. `root` for DietPi).
+    echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `docker volume inspect -f {{.Mountpoint}} roon-extensions`/binds/roon-extension-cd-ripper/root/inserted' root\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
 
 Then use the following to activate the rule:
 
