@@ -62,7 +62,11 @@ Follow the instructions in the first post of the [CD Player thread](https://comm
 Follow the instructions in the first post of the [CD Ripper thread](https://community.roonlabs.com/t/roon-extension-cd-ripper/66590), supply the found Optical Drive Path (see step 3) in the Docker Install Options during the installation.
 
 #### (Optional) Setup Auto Rip (version &ge; 0.4.0)
-To setup the Auto Rip feature the udev system of the Linux host has to be configured. The command used to do this depends on how the Extension Manager was installed. For the DietPi setup and other Linux systems that used the `setup.sh` script for installation the required command is:
+To setup the Auto Rip feature the udev system of the Linux host has to be configured, a rule has to be created for this. Rules are stored in the `/etc/udev/rules.d/` directory:
+
+    sudo mkdir -p /etc/udev/rules.d/
+
+The command used to create the rule depends on how the Extension Manager was installed. For the DietPi setup and other Linux systems that used the `setup.sh` script for installation the required command is:
 
     echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `npm config get prefix`/lib/binds/roon-extension-cd-ripper/root/inserted' ${USER}\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
 
@@ -72,7 +76,7 @@ If the Roon Extension Manager is running in a Docker container then the required
 
     echo "SUBSYSTEM==\"block\", SUBSYSTEMS==\"scsi\", KERNEL==\"sr?\", ENV{ID_TYPE}==\"cd\", ENV{ID_CDROM}==\"?*\", ENV{ID_CDROM_MEDIA_TRACK_COUNT_AUDIO}==\"?*\", ACTION==\"change\", RUN+=\"/bin/su -lc 'echo 1 > `docker volume inspect -f {{.Mountpoint}} roon-extensions`/binds/roon-extension-cd-ripper/root/inserted' root\"" | sudo tee /etc/udev/rules.d/80-audio-cd.rules
 
-Then use the following to activate the rule:
+Last step is to activate the rule:
 
     sudo udevadm control --reload-rules && udevadm trigger
 
