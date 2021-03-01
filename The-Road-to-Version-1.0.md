@@ -40,8 +40,6 @@ As said, the approach for version 1.0 is to make choices on technology in order 
 - Extension distribution is performed via Docker images
 - Docker images are of the Linux variant
 
-One "npm legacy" extension, with a snapshot of current npm based extensions, might be provided to smoothen the transition and to serve users that rely on no longer maintained extensions.
-
 ### What does this bring?
 Making these choices gives the opportunity for a big clean-up of the source code, all the code that is no longer there doesn't have to be maintained :)
 
@@ -51,16 +49,20 @@ Besides that, streamlining development gives room for new features, a few that p
 - Managing the resources available to extensions, providing a more robust integration on resource limited and audio critical platforms
 
 ### What's the impact for users?
-Windows and macOS users that really have to stick to these platforms have to run the Extension Manager in a Linux Virtual Machine. There is already a description available on how to do this with [DietPi](https://github.com/TheAppgineer/roon-extension-manager/wiki/VM-Setup-Instructions). You can already give this a try today.
+Users that run a Linux based system have to perform an upgrade. While Docker was optional for version 0.x it is mandatory for version 1.x. On the other hand git and npm are no longer needed.
 
-The recommended approach is to buy a Raspberry Pi and use that to run your extensions, especially if you are not that tech savvy.
+If you don't have a Linux based system then the recommended approach, especially if you are not that tech savvy, is to buy a Raspberry Pi and use that to run your extensions.
+
+Windows and macOS users that really have to stick to these platforms have to run the Extension Manager in a Linux Virtual Machine. There is already a description available on how to do this with [DietPi](https://github.com/TheAppgineer/roon-extension-manager/wiki/VM-Setup-Instructions). You can already give this a try today.
 
 ### What's the impact for extension developers?
 npm distributed extensions have to be converted to Docker images, at least when they get updated. A description on how to do this and a template Dockerfile will be provided to support the transition.
 
 As a side effect, this transition will also make clear which extensions are no longer maintained.
 
+One "npm legacy" extension, with snapshots of npm based extensions, might be provided to smoothen the transition and to serve users that rely on no longer maintained extensions.
+
 ## Current status
 Meanwhile all the clean-up work has been performed and a beta version is available. This beta has all the features that you know from the latest 0.x version.
 
-The current 1.0 repository only contains the Docker based extensions that were already available, as the beta is also provided to make the conversion of the other extensions possible.
+The current 1.0 repository only contains the Docker based extensions that were already available, the beta phase is meant to give developers time to make the transition.
