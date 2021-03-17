@@ -65,4 +65,4 @@ One "npm legacy" extension, with snapshots of npm based extensions, might be pro
 ## Current status
 Meanwhile all the clean-up work has been performed and a beta version is available. This beta has all the features that you know from the latest 0.x version.
 
-The current 1.0 repository only contains the Docker based extensions that were already available, the beta phase is meant to give developers time to make the transition.
+The current 1.0 repository contains the Docker based extensions that are already available, the beta phase is meant to give developers time to make the transition. To make this transition quick and easy a tool is created that can adapt the extension code, create and publish the Docker image on Docker Hub and integrate the image in the Extension Manager for testing purposes. The tool is called the [Roon Extension Generator](https://github.com/TheAppgineer/roon-extension-generator) and its use is described in the README file.
