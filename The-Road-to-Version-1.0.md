@@ -19,7 +19,7 @@ I tried to reach this by getting the Extension Manager running on as many platfo
 - February 2019:  Support for Docker based extensions added
 - March 2021:     Plans for Roon Extension Manager version 1.0 announced
 
-The timeline shows that the Extension Manager can be considered feature complete since February 2019, after which the maintenance phase took off. This includes the maintenance on all the different platforms, installers and underlaying tools, which brings me to the following:
+The time-line shows that the Extension Manager can be considered feature complete since February 2019, after which the maintenance phase took off. This includes the maintenance on all the different platforms, installers and underlaying tools, which brings me to the following:
 
 ### Too many maintenance tasks
 #### Different installers / operating systems
@@ -62,7 +62,3 @@ As a side effect, this transition will also make clear which extensions are no l
 
 One "npm legacy" extension, with snapshots of npm based extensions, might be provided to smoothen the transition and to serve users that rely on no longer maintained extensions.
 
-## Current status
-Meanwhile all the clean-up work has been performed and a beta version is available. This beta has all the features that you know from the latest 0.x version.
-
-The current 1.0 repository contains the Docker based extensions that are already available, the beta phase is meant to give developers time to make the transition. To make this transition quick and easy a tool is created that can adapt the extension code, create and publish the Docker image on Docker Hub and integrate the image in the Extension Manager for testing purposes. The tool is called the [Roon Extension Generator](https://github.com/TheAppgineer/roon-extension-generator) and its use is described in the README file.

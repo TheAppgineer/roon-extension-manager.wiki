@@ -26,13 +26,13 @@ The biggest issue users ran into is the installation of the extensions. That led
 ## What's the goal?
 The goal of the project is to make it (much) easier for developers to distribute their extensions and for users to put them into use.
 
-The project consists out of multiple parts, the most important ones being:
+The project consists out of multiple parts, the main ones being:
 
 ### The Extension Repository
-The [repository](https://github.com/TheAppgineer/roon-extension-manager/wiki/Extension-Repository) contains the community developed extensions. There are extensions for volume and source control on specific devices, extensions that add playback modes and extensions that expose Roon functionality via web interfaces. New extensions will be added when they arrive, if the author agrees on inclusion.
+The [Repository](https://github.com/TheAppgineer/roon-extension-manager/wiki/Extension-Repository) contains the community developed extensions. There are extensions for volume and source control on specific devices, extensions that add playback modes and extensions that expose Roon functionality via web interfaces. New extensions will be added when they arrive, if the author agrees on inclusion.
 
 ### The Extension Manager
-The Extension Manager is a special extension that allows for the installation of the extensions included in the repository. Via Settings&rightarrow;Extensions within Roon the repository can be viewed and an extension can be selected to perform a certain action on it.
+The Extension Manager is a special extension that allows for the installation of the extensions included in the repository. Via ☰→Settings&rightarrow;Extensions within Roon the repository can be viewed and an extension can be selected to perform a certain action on it.
 
 Possible actions are:
 
@@ -43,18 +43,15 @@ Possible actions are:
 * Restart
 * Stop
 
-An image of the Settings screen:<br>
-<img src="https://github.com/TheAppgineer/roon-extension-manager-packaging/blob/master/images/roon-extension-manager.jpg" alt="Roon Extension Manager" width="500px"/>
+The Extension Manager Settings dialog:<br><img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/roon-extension-manager.png" alt="Roon Extension Manager" width="500px"/>
 
-There is also a video on [YouTube](https://www.youtube.com/watch?v=iW1ZNlQr_so)
+<br>
 
-### The Installation Packages
-To simplify [installation](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation) there are installers available for Windows, there is an installation script for Linux and there is a Docker image. Manual installation is possible on Windows, Linux and Mac OS.
+Head over to the [Installation](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation) page to learn about supported systems and to get detailed instructions on installation and set up.
 
-## Status
-The project is in active development for quite some time (June 2017) but the developed software is still in beta status, as is the Roon API it depends on (as stated above).
+### The Extension Generator
 
-This doesn't mean that it is not usable, it surely is. Developers submitted their extensions to the repository and the number of users that are running the manager and other extensions with good results keeps on growing. The release of the different installers definitely had a positive impact on the usability. Simplifying installation remains an important focus point.
+The Extension Generator is a tool that extension developers can use to create multi-architecture Docker images for their extensions. Usage instructions can be found in the [README](https://github.com/TheAppgineer/roon-extension-generator/blob/master/README.md) file.
 
 ## @ Roon Labs Community
 https://community.roonlabs.com/c/tinkering/roonapi

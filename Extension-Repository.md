@@ -2,51 +2,40 @@
 
 The tables below show the extensions that are included in the Extension Repository, these can be installed directly from the Roon Extension Manager.
 
-_Entries marked with * require Docker for Linux_
-
 ### Playback
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
 |Alarm Clock|The&nbsp;Appgineer|Roon Extension to start or stop playback on a specific zone at a specific time|[Roon&nbsp;Labs Community](https://community.roonlabs.com/t/roon-extension-alarm-clock/21556)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-alarm-clock)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-alarm-clock)|
-|CD Player*|The Appgineer|Extension that adds a CD player to your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-cd-player/75941)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-cd-player)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-cd-player)|
-|it'roXs!|Boris Schaedler|Roon Extension for Android App it'roXs!|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-and-android-app-itroxs/105916)<br>[GitHub](https://github.com/bsc101/roon-extension-itroxs)<br>[Docker Hub](https://hub.docker.com/r/comassky/itroxs)|
+|CD Player|The Appgineer|Extension that adds a CD player to your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-cd-player/75941)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-cd-player)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-cd-player)|
 |Queue Bot|The Appgineer|Insert control actions like Pause and Standby in the Roon queue|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-queue-bot/104271)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-queue-bot)|
 |Random Radio|The Appgineer|Roon Extension to play random tracks or albums|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-random-radio/35978)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-random-radio)|
 
 ### Device Control
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
-|Arcam AVR|Doc Bobo|Roon Volume Control Extension for Arcam AVR390 / 550 / 850 / AV860 / SR250 receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-arcam-avr/36842)<br>[Github](https://github.com/docbobo/roon-extension-arcam)|
-|Denon/Marantz AVR|Doc Bobo|Roon Volume Control Extension for Denon/Marantz AV receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-denon-marantz-av-receiver/27014)<br>[GitHub](https://github.com/docbobo/roon-extension-denon)|
 |Devialet Phantom Volume Control|Roon Labs, LLC|Roon Extension to let Roon control the Devialet Phantom Premier's volume|[Roon Labs Community](https://community.roonlabs.com/t/almost-roon-ready-devialet-phantom-w-knob/74391)<br>[GitHub](https://github.com/RoonLabs/roon-extension-devialet-phantom-volume)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-devialet-phantom-volume)|
-|Meridian Volume / Source Control*|Roon Labs, LLC|Roon extension for source and volume control of Meridian systems that are not driven by Sooloos endpoints|[Roon Labs Community](https://community.roonlabs.com/t/meridian-roon-extension/30293)<br>[GitHub](https://github.com/RoonLabs/roon-extension-meridian)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-meridian)|
-|Onkyo/Pioneer AVR|Marcel van der Veldt|Roon extension for source and volume control of Onkyo and Pioneer receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-onkyo-pioneer-av-receiver-volume-control/36800)<br>[GitHub](https://github.com/marcelveldt/roon-extension-onkyo)|
-|Rotel Amps<br>(IP Control)|Boris Schaedler|Roon Volume/Source Control Extension to control Rotel amps via network|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-rotel-volume-source-control/46951)<br>[GitHub](https://github.com/bsc101/roon-extension-rotel)|
-|TAG McLaren Audio Source Control*|The Appgineer|Roon extension for source control of TAG McLaren Audio devices|[Roon Labs Community](https://community.roonlabs.com/t/20-year-old-dac-and-todays-dac-s-with-pcm-redbook-flac-files-what-s-going-on/104832/8)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-tag-mclaren)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-tag-mclaren)|
+|Meridian Volume / Source Control|Roon Labs, LLC|Roon extension for source and volume control of Meridian systems that are not driven by Sooloos endpoints|[Roon Labs Community](https://community.roonlabs.com/t/meridian-roon-extension/30293)<br>[GitHub](https://github.com/RoonLabs/roon-extension-meridian)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-meridian)|
+|TAG McLaren Audio Source Control|The Appgineer|Roon extension for source control of TAG McLaren Audio devices|[Roon Labs Community](https://community.roonlabs.com/t/20-year-old-dac-and-todays-dac-s-with-pcm-redbook-flac-files-what-s-going-on/104832/8)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-tag-mclaren)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-tag-mclaren)|
 
 ### Remote Control
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
-|Deep&nbsp;Harmony*|Khazul|A Roon Extension for Logitech Harmony|[Roon&nbsp;Labs Community](https://community.roonlabs.com/t/roon-extension-deep-harmony-rich-feature-set-for-logitech-harmony/47769)<br>[GitHub](https://github.com/Khazul/roon-extension-deep-harmony-release)<br>[Docker Hub](https://hub.docker.com/r/khazul/roon-extension-deep-harmony)|
-|Griffin Powermate*|Roon Labs, LLC|Griffin Powermate USB controller|[GitHub](https://github.com/RoonLabs/roon-extension-powermate)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-powermate)|
+|Deep&nbsp;Harmony|Khazul|A Roon Extension for Logitech Harmony|[Roon&nbsp;Labs Community](https://community.roonlabs.com/t/roon-extension-deep-harmony-rich-feature-set-for-logitech-harmony/47769)<br>[GitHub](https://github.com/Khazul/roon-extension-deep-harmony-release)<br>[Docker Hub](https://hub.docker.com/r/khazul/roon-extension-deep-harmony)|
+|Griffin Powermate|Roon Labs, LLC|Griffin Powermate USB controller|[GitHub](https://github.com/RoonLabs/roon-extension-powermate)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-powermate)|
 |iPort Surface Mount with Buttons|Roon&nbsp;Labs, LLC|Roon Extension to let the iPort Surface Mount with Buttons control Roon|[GitHub](https://github.com/RoonLabs/roon-extension-iport-sm-buttons)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-iport-sm-buttons)|
-|Logitech Harmony|Doc Bobo|Roon Source Control Extension to control Logitech Harmony activities|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-logitech-harmony/26732)<br>[GitHub](https://github.com/docbobo/roon-extension-harmony)|
 
 ### Web / Connectivity
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
-|Community DJ|David 'Nugget' McNett|Synchronize playback among multiple Roon Cores|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-community-dj/103079)<br>[GitHub](https://github.com/nugget/roon-community-dj)|
-|RESTful Roon Remote|Varun Randery|Control Roon using HTTP GET requests from any device|[GitHub](https://github.com/varunrandery/roon-remote)|
-|Web Controller|Mike Plugge|Roon Extension which provides a web interface based remote|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-roon-web-controller/28412)<br>[GitHub](https://github.com/pluggemi/roon-web-controller)|
 
 ### Entrypoints
 Entrypoints is a collection of Roon extensions that act as an input to your Roon system. Music from input devices like turntables, cd players and phones can be streamed to Roon zones and can use the Roon specific features like DSP.
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
-|Audio Entrypoint*|The Appgineer|An Entrypoint that lets Audio enter into your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-audio)|
-|BT Entrypoint*|The Appgineer|An Entrypoint that lets Bluetooth Audio enter into your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-bluetooth)|
-|CD Entrypoint*|The Appgineer|An Entrypoint that lets CD Audio enter into your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-cd-audio)|
-|Entrypoint Gateway*|The Appgineer|The gateway between all your Entrypoints and your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-gateway)|
+|Audio Entrypoint|The Appgineer|An Entrypoint that lets Audio enter into your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-audio)|
+|BT Entrypoint|The Appgineer|An Entrypoint that lets Bluetooth Audio enter into your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-bluetooth)|
+|CD Entrypoint|The Appgineer|An Entrypoint that lets CD Audio enter into your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-cd-audio)|
+|Entrypoint Gateway|The Appgineer|The gateway between all your Entrypoints and your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/entrypoints-the-audio-entrance-to-roon/121341)<br>[Wiki](https://github.com/TheAppgineer/roon-entrypoints/wiki)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/entrypoint-gateway)|
 
 ### Automation
 |Extension|Author|Description|References|
@@ -57,7 +46,21 @@ Entrypoints is a collection of Roon extensions that act as an input to your Roon
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
 |Art Scraper|The Appgineer|Roon Extension to scrape cover art images from your library|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-art-scraper/102508)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-art-scraper)|
-|CD Ripper*|The Appgineer|Extension that adds a CD ripper to your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-cd-ripper/66590)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-cd-ripper)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-cd-ripper)|
+|CD Ripper|The Appgineer|Extension that adds a CD ripper to your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-cd-ripper/66590)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-cd-ripper)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-cd-ripper)|
+
+### Snapshots
+Snapshots bundles those extensions from the 0.x Extension Repository that are not yet available as a Docker image. It is meant to smoothen the transition to 1.0 and to provide a means to run extensions that are no longer maintained. It is installed from the System category in the Extension Manager. You can start the individual extensions via the Extension Snapshots Settings.
+|Extension|Author|Description|References|
+|:--|:--|:--|:--|
+|it'roXs!|Boris Schaedler|Roon Extension for Android App it'roXs!|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-and-android-app-itroxs/105916)<br>[GitHub](https://github.com/bsc101/roon-extension-itroxs)<br>[Docker Hub](https://hub.docker.com/r/comassky/itroxs)|
+|Arcam AVR|Doc Bobo|Roon Volume Control Extension for Arcam AVR390 / 550 / 850 / AV860 / SR250 receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-arcam-avr/36842)<br>[Github](https://github.com/docbobo/roon-extension-arcam)|
+|Denon/Marantz AVR|Doc Bobo|Roon Volume Control Extension for Denon/Marantz AV receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-denon-marantz-av-receiver/27014)<br>[GitHub](https://github.com/docbobo/roon-extension-denon)|
+|Onkyo/Pioneer AVR|Marcel van der Veldt|Roon extension for source and volume control of Onkyo and Pioneer receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-onkyo-pioneer-av-receiver-volume-control/36800)<br>[GitHub](https://github.com/marcelveldt/roon-extension-onkyo)|
+|Rotel Amps<br>(IP Control)|Boris Schaedler|Roon Volume/Source Control Extension to control Rotel amps via network|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-rotel-volume-source-control/46951)<br>[GitHub](https://github.com/bsc101/roon-extension-rotel)|
+|Logitech Harmony|Doc Bobo|Roon Source Control Extension to control Logitech Harmony activities|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-logitech-harmony/26732)<br>[GitHub](https://github.com/docbobo/roon-extension-harmony)|
+|Community DJ|David 'Nugget' McNett|Synchronize playback among multiple Roon Cores|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-community-dj/103079)<br>[GitHub](https://github.com/nugget/roon-community-dj)|
+|RESTful Roon Remote|Varun Randery|Control Roon using HTTP GET requests from any device|[GitHub](https://github.com/varunrandery/roon-remote)|
+|Web Controller|Mike Plugge|Roon Extension which provides a web interface based remote|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-roon-web-controller/28412)<br>[GitHub](https://github.com/pluggemi/roon-web-controller)|
 
 ## Other Extensions
 
@@ -67,10 +70,9 @@ Not all extensions are included in the Extension Repository. The table below lis
 |:--|:--|:--|:--|
 |Apple TV|Russell Valiant|A simple TV remote for the Apple TV|[Roon Labs Community](https://community.roonlabs.com/t/apple-tv-extension-roon-tv-remote/109448)<br>[Buy](https://apps.apple.com/app/id1517897247)|
 |CEC Controller|Benjamin Bellamy|Roon CEC Controller Extension|[Roon Labs Community](https://community.roonlabs.com/t/roon-cec-controller-extension/51677)<br>[GitHub](https://github.com/benjaminbellamy/roon-cec-controller-extension)|
-|Discord Rich Presence|James&nbsp;Conway|Roon Extension to show in Discord Rich Presence what you are listening to|[Github](https://github.com/jamesxsc/roon-discord-rp)
+|Discord Rich Presence|James&nbsp;Conway|Roon Extension to show in Discord Rich Presence what you are listening to|[Github](https://github.com/jamesxsc/roon-discord-rp)|
 |HTTP API|St0g1e|HTTP Calls for Roon APIs|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-http-apis/24939)<br>[GitHub](https://github.com/st0g1e/roon-extension-http-api)|
 |Home Assistant|Marcel van der Veldt<br>Greg Dowling|Home Assistant component for Roon|[Roon Labs Community](https://community.roonlabs.com/t/roon-module-for-home-assistant/36186)<br>[Home Assistant](https://www.home-assistant.io/integrations/roon/)|
-|Keyboard Remote|Martin Maisey|Roon Extension to control playback based on key presses|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-keyboard-remote/30228)<br>[GitHub](https://github.com/mjmaisey/roon-extension-keyboard-remote)
-|rooDial|DrCWO|A solution to use the Microsoft Surface Dial as a wireless volume control for Roon|[Roon Labs Community](https://community.roonlabs.com/t/roodial-a-wireless-volume-knob-for-roon-with-microsoft-surface-dial/134502)<br>[Buy](https://sellcodes.com/7oWuMUUF)|
-|rooUPnP|DrCWO|An inexpensive and handy solution to use UPNP/DLNA streamers with Roon|[Roon Labs Community](https://community.roonlabs.com/t/rooupnp-finally-a-roon-extension-for-upnp-streamers/149977)<br>[Buy](https://sellcodes.com/pKGxXQpr)|
-|Yamaha AVR|statesofpop|A Roon extension to control Yamaha AV receivers|[GitHub](https://github.com/statesofpop/roon-yamaha)
+|Keyboard Remote|Martin Maisey|Roon Extension to control playback based on key presses|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-keyboard-remote/30228)<br>[GitHub](https://github.com/mjmaisey/roon-extension-keyboard-remote)|
+|rooExtend|DrCWO|A Raspberry Pi image containing multiple extensions, including rooDial, roo6D, rooUPnP|[Buy](https://rooextend.com/index.html)|
+|Yamaha AVR|statesofpop|A Roon extension to control Yamaha AV receivers|[GitHub](https://github.com/statesofpop/roon-yamaha)|
