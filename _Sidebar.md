@@ -3,20 +3,20 @@
 <br>
 
 ## [Home](https://github.com/TheAppgineer/roon-extension-manager/wiki)
-### [A version 0.x retrospective](https://github.com/TheAppgineer/roon-extension-manager/wiki/The-road-to-Version-1.0#a-version-0x-retrospective)
+### &ensp;[A version 0.x retrospective](https://github.com/TheAppgineer/roon-extension-manager/wiki/The-road-to-Version-1.0#a-version-0x-retrospective)
 
-### [The version 1.x approach](https://github.com/TheAppgineer/roon-extension-manager/wiki/The-road-to-Version-1.0#the-version-1x-approach)
+### &ensp;[The version 1.x approach](https://github.com/TheAppgineer/roon-extension-manager/wiki/The-road-to-Version-1.0#the-version-1x-approach)
 
 ## [Repository](https://github.com/TheAppgineer/roon-extension-manager/wiki/Extension-Repository)
 
 ## [Installation](https://github.com/TheAppgineer/roon-extension-manager/wiki/Installation)
-### [DietPi Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/DietPi-Setup-Instructions)
+### &ensp;[DietPi Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/DietPi-Setup-Instructions)
 
-### [VM Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/VM-Setup-Instructions)
+### &ensp;[VM Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/VM-Setup-Instructions)
 
 ## [Usage](https://github.com/TheAppgineer/roon-extension-manager/wiki/Usage)
 
 ## Outdated
 
-### 	[DIY Projects](https://github.com/TheAppgineer/roon-extension-manager/wiki/DIY-Projects)
+### &ensp;[DIY Projects](https://github.com/TheAppgineer/roon-extension-manager/wiki/DIY-Projects)
 
