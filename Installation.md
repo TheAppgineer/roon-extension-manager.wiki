@@ -2,7 +2,7 @@ The Roon Extension Manager can be installed on a variety of systems, this page c
 
 <br>
 
-[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-logo.jpg" alt="DietPi Logo" width="80px"/>](#dietpi--v610)&ensp;&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-logo.jpg" alt="DietPi Logo" width="80px"/>](#dietpi--v72)&ensp;&ensp;&ensp;&ensp;&ensp;
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/linux-logo.png" alt="Linux Logo" width="80px"/>](#linux)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/docker-logo.png" alt="Docker Logo" width="80px"/>](#docker)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/windows10-logo.png" alt="Windows 10 Logo" width="80px"/>](#windows)&ensp;&ensp;&ensp;&ensp;
@@ -84,9 +84,13 @@ The script is used successfully on Ubuntu, Arch Linux and DietPi but should work
 
   `sudo ./rem-setup.sh`
 
-<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rem-setup.png" alt="Setup Script"/>
+<br>
 
 > ℹ️ The Setup Script performs an upgrade in case an old installation is found.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rem-setup.png" alt="Setup Script"/>
 
 ### Uninstall
 - Download the Setup Script
@@ -123,6 +127,7 @@ The `docker run` command can be used to create a container from the image. The f
 ```
 docker run -d --network host --restart unless-stopped --name roon-extension-manager --group-add <docker-gid> -v rem_data:/home/node/.rem/ -v /var/run/docker.sock:/var/run/docker.sock -e "TZ=<timezone>" --log-driver journald theappgineer/roon-extension-manager:v1.x-standalone
 ```
+<br>
 
 > ℹ️ As most web interfaces of NASes do not provide all the required option types it might be necessary to create the container with the above command via an ssh connection.
 
