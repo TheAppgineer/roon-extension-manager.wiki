@@ -36,7 +36,9 @@
 
 10. Select OK to close the Settings window.
 
-_Note: If you don't want the mouse pointer captured when you click the DietPi window then you can disable it by running the following in a Command window:_
+<br>
+
+>ℹ️ If you don't want the mouse pointer captured when you click the DietPi window then you can disable it by running the following in a Command window:
 
     "\Program Files\Oracle\VirtualBox\VBoxManage.exe" setextradata DietPi_VirtualBox-x86_64-Buster GUI/MouseCapturePolicy Disabled
 
@@ -45,5 +47,7 @@ _Note: If you don't want the mouse pointer captured when you click the DietPi wi
 
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-vm/07-toolbar-start.png" alt="Start VM" width="600px"/><br><br>
 
-12. Now follow the [DietPi Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/DietPi-Setup-Instructions#step-2-connect-to-the-pi)
+12. Wait till the scrolling messages stop and you are asked to log in
+
+13. Now follow the [DietPi Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/DietPi-Setup-Instructions#step-3-install-the-roon-extension-manager)
 
