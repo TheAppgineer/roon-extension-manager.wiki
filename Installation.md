@@ -110,7 +110,7 @@ If Docker is already used to run containers for other applications it might be p
 
 In such a setup also the updates of the Extension Manager have to be done manually as the `standalone` image doesn’t support the update action for the manager itself.
 
-#### Determine environment variables
+### Determine environment variables
 
 Two environment variables have to be supplied during container creation. The first one is the Docker group ID `<docker-gid>`, it is determined with this command:
 
@@ -120,7 +120,7 @@ stat -c '%g' /var/run/docker.sock
 
 The second one is the timezone `<timezone>`, valid values can be found in the TZ column of [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-#### Using docker run
+### Using docker run
 
 The `docker run` command can be used to create a container from the image. The full command to be used is shown below, in which the variable indicators have to be replaced with the values found in the previous step.
 
@@ -131,7 +131,18 @@ docker run -d --network host --restart unless-stopped --name roon-extension-mana
 
 > ℹ️ As most web interfaces of NASes do not provide all the required option types it might be necessary to create the container with the above command via an ssh connection.
 
-#### Using docker-compose
+#### Update
+The manual creation of the container implies that also an update has to be performed manually. The steps to take are:
+
+* Stop the running container: `docker stop roon-extension-manager`
+* Remove the container: `docker rm roon-extension-manager`
+* Remove the old image: `docker rmi theappgineer/roon-extension-manager:v1.x-standalone`
+* Create a new container by repeating the docker run command, as given above
+<br>
+
+> ℹ️ These steps also have to be performed in case of an upgrade from the 0.x version.
+
+### Using docker-compose
 
 It is also possible to use the [Docker compose file](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager/v1.x/rem.yml), the environment variables can be set in an [.env file](https://raw.githubusercontent.com/TheAppgineer/roon-extension-manager/v1.x/.env) or be directly inserted in the .yml file.
 
