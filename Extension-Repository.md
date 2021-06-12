@@ -6,7 +6,7 @@ The tables below show the extensions that are included in the Extension Reposito
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
 |Alarm Clock|The&nbsp;Appgineer|Roon Extension to start or stop playback on a specific zone at a specific time|[Roon&nbsp;Labs Community](https://community.roonlabs.com/t/roon-extension-alarm-clock/21556)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-alarm-clock)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-alarm-clock)|
-|CD Player|The Appgineer|Extension that adds a CD player to your Roon system|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-cd-player/75941)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-cd-player)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-cd-player)|
+|it'roXs!|Boris Schaedler|Roon Extension for Android App it'roXs!|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-and-android-app-itroxs/105916)<br>[GitHub](https://github.com/bsc101/roon-extension-itroxs)<br>[Docker Hub](https://hub.docker.com/r/bsc101/roon-extension-itroxs)|
 |Queue Bot|The Appgineer|Insert control actions like Pause and Standby in the Roon queue|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-queue-bot/104271)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-queue-bot)|
 |Random Radio|The Appgineer|Roon Extension to play random tracks or albums|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-random-radio/35978)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-random-radio)|
 
@@ -23,6 +23,7 @@ The tables below show the extensions that are included in the Extension Reposito
 |Deep&nbsp;Harmony|Khazul|A Roon Extension for Logitech Harmony|[Roon&nbsp;Labs Community](https://community.roonlabs.com/t/roon-extension-deep-harmony-rich-feature-set-for-logitech-harmony/47769)<br>[GitHub](https://github.com/Khazul/roon-extension-deep-harmony-release)<br>[Docker Hub](https://hub.docker.com/r/khazul/roon-extension-deep-harmony)|
 |Griffin Powermate|Roon Labs, LLC|Griffin Powermate USB controller|[GitHub](https://github.com/RoonLabs/roon-extension-powermate)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-powermate)|
 |iPort Surface Mount with Buttons|Roon&nbsp;Labs, LLC|Roon Extension to let the iPort Surface Mount with Buttons control Roon|[GitHub](https://github.com/RoonLabs/roon-extension-iport-sm-buttons)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-iport-sm-buttons)|
+|SpaceNavigator Volume Control|Klaus Engel|A volume control Roon Extension for the SpaceNavigator space mouse|[Roon Labs Community](https://community.roonlabs.com/t/volume-knob-roon-extension-for-3dconnexion-spacemouse-wireless-compact-and-spacenavigator/151919)<br>[GitHub](https://github.com/KlausDEngel/roon-spacenav)<br>[Docker Hub](https://hub.docker.com/r/klausengel/roon-spacenav)|
 
 ### Web / Connectivity
 |Extension|Author|Description|References|
@@ -52,7 +53,6 @@ Entrypoints is a collection of Roon extensions that act as an input to your Roon
 Snapshots bundles those extensions from the 0.x Extension Repository that are not yet available as a Docker image. It is meant to smoothen the transition to 1.0 and to provide a means to run extensions that are no longer maintained. It is installed from the System category in the Extension Manager. You can start the individual extensions via the Extension Snapshots Settings.
 |Extension|Author|Description|References|
 |:--|:--|:--|:--|
-|it'roXs!|Boris Schaedler|Roon Extension for Android App it'roXs!|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-and-android-app-itroxs/105916)<br>[GitHub](https://github.com/bsc101/roon-extension-itroxs)<br>[Docker Hub](https://hub.docker.com/r/comassky/itroxs)|
 |Arcam AVR|Doc Bobo|Roon Volume Control Extension for Arcam AVR390 / 550 / 850 / AV860 / SR250 receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-arcam-avr/36842)<br>[Github](https://github.com/docbobo/roon-extension-arcam)|
 |Denon/Marantz AVR|Doc Bobo|Roon Volume Control Extension for Denon/Marantz AV receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-denon-marantz-av-receiver/27014)<br>[GitHub](https://github.com/docbobo/roon-extension-denon)|
 |Onkyo/Pioneer AVR|Marcel van der Veldt|Roon extension for source and volume control of Onkyo and Pioneer receivers|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-onkyo-pioneer-av-receiver-volume-control/36800)<br>[GitHub](https://github.com/marcelveldt/roon-extension-onkyo)|
