@@ -56,4 +56,4 @@ The Extension Generator is a tool that extension developers can use to create mu
 ## @ Roon Labs Community
 https://community.roonlabs.com/c/tinkering/roonapi
 
-https://community.roonlabs.com/t/roon-extension-manager/26632
+https://community.roonlabs.com/t/let-me-introduce-roon-extension-manager-1-0/161624
