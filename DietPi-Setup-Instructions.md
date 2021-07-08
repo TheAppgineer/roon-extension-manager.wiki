@@ -22,6 +22,10 @@
 
 * Login with the username `root` and the password `dietpi`
 * Follow the instructions till you reach the software menu
+* Select the 'DietPi-Config' category, move down the list and select 'Language/Regional Options'
+* Set the 'Timezone' and 'Keyboard' options for your region
+* Press Tab and select `Back` to go back to the previous menu
+* Press Tab and select `Exit`, then select `Ok` to go back to the software menu
 * Select the 'Browse Software' category, move down the list and select the Roon Extension Manager (86) in the 'Media Systems' group (select by pressing space-bar)
 * Press Tab to highlight `OK` and press Enter to go back to the previous menu
 * Move down to the Install option and press Enter
