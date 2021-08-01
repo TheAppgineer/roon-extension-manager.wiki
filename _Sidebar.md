@@ -21,4 +21,4 @@
 ### &ensp;[DIY Projects](https://github.com/TheAppgineer/roon-extension-manager/wiki/DIY-Projects)
 
 ## Support the Project
-<a href="https://www.buymeacoffee.com/theappgineer" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="217px"></a>
+<a href="https://www.buymeacoffee.com/theappgineer" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200px"></a>
