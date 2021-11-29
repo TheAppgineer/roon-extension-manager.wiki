@@ -3,7 +3,7 @@
 ### Step 1: Install DietPi
 
 * Download and Install [Balena Etcher](https://www.balena.io/etcher/), it is available for Windows, Mac and Linux
-* Download the [DietPi for Raspberry Pi image](https://dietpi.com/downloads/images/DietPi_RPi-ARMv6-Buster.7z) and extract the `DietPi_vx.xx.img` file
+* Download the [DietPi for Raspberry Pi image](https://dietpi.com/downloads/images/DietPi_RPi-ARMv7-Bullseye.7z) and extract the `DietPi_RPi-xxx.img` file
 * Start Etcher, select the DietPi image file, select your SD card as target, and Flash!
 * Plug the SD card into your Raspberry Pi and turn it on
 
