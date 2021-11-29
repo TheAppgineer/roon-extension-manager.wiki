@@ -6,7 +6,7 @@
 
 2. Install the VirtualBox package first followed by the VirtualBox Extension Pack.<br>
 
-3. Next download the [DietPi VirtualBox image](https://dietpi.com/downloads/images/DietPi_VirtualBox-x86_64-Buster.7z) and extract the `DietPi_VirtualBox-x86_64-Buster.ova` file from the 7zip file.
+3. Next download the [DietPi VirtualBox image](https://dietpi.com/downloads/images/DietPi_VirtualBox-x86_64-Bullseye.7z) and extract the `DietPi_VirtualBox-x86_64-Bullseye.ova` file from the 7zip file.
 
 ### Import the DietPi Virtual Machine
 4. Start VirtualBox and select Import Appliance... from the File menu:<br>
