@@ -13,7 +13,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-vm/01-import.png" alt="Import" width="600px"/><br><br>
 
-5. Select the Browse button, right from the file input field, and select the `DietPi_VirtualBox-x86_64-Buster.ova` file:<br>
+5. Select the Browse button, right from the file input field, and select the `DietPi_VirtualBox-x86_64-Bullseye.ova` file:<br>
 
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-vm/02-appliance.png" alt="Select Appliance" width="600px"/><br><br>
 
@@ -22,7 +22,7 @@
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-vm/03-settings.png" alt="Create Appliance" width="600px"/><br><br>
 
 ### Adjust the Settings
-7. In the left pane of the VirtualBox Manager you should now see a VM named DietPi_VirtualBox-x86_64-Buster. Select it and then select the Settings button in the toolbar:<br>
+7. In the left pane of the VirtualBox Manager you should now see a VM named DietPi_VirtualBox-x86_64-Bullseye. Select it and then select the Settings button in the toolbar:<br>
 
 <img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-vm/04-toolbar-settings.png" alt="Settings" width="600px"/><br><br>
 
@@ -40,7 +40,7 @@
 
 >ℹ️ If you don't want the mouse pointer captured when you click the DietPi window then you can disable it by running the following in a Command window:
 
-    "\Program Files\Oracle\VirtualBox\VBoxManage.exe" setextradata DietPi_VirtualBox-x86_64-Buster GUI/MouseCapturePolicy Disabled
+    "\Program Files\Oracle\VirtualBox\VBoxManage.exe" setextradata DietPi_VirtualBox-x86_64-Bullseye GUI/MouseCapturePolicy Disabled
 
 ### Start the Virtual Machine
 11. Select the Start button in the toolbar to start the DietPi VM:<br>
