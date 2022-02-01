@@ -15,6 +15,7 @@ The tables below show the extensions that are included in the Extension Reposito
 |:--|:--|:--|:--|
 |Devialet Phantom Volume Control|Roon Labs, LLC|Roon Extension to let Roon control the Devialet Phantom Premier's volume|[Roon Labs Community](https://community.roonlabs.com/t/almost-roon-ready-devialet-phantom-w-knob/74391)<br>[GitHub](https://github.com/RoonLabs/roon-extension-devialet-phantom-volume)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-devialet-phantom-volume)|
 |Meridian Volume / Source Control|Roon Labs, LLC|Roon extension for source and volume control of Meridian systems that are not driven by Sooloos endpoints|[Roon Labs Community](https://community.roonlabs.com/t/meridian-roon-extension/30293)<br>[GitHub](https://github.com/RoonLabs/roon-extension-meridian)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-meridian)|
+|Moon Volume/Source/Power Control|Guy Maurier|Roon Extension to provide Roon control for Simaudio Moon devices via RS-232|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-control-simaudio-moon-amplifier-through-rs-232/186610)<br>[GitHub](https://github.com/guymaurier/roon-extension-simaudio-moon)<br>[Docker Hub](https://hub.docker.com/r/guymaurier/roon-extension-simaudio-moon)|
 |TAG McLaren Audio Source Control|The Appgineer|Roon extension for source control of TAG McLaren Audio devices|[Roon Labs Community](https://community.roonlabs.com/t/20-year-old-dac-and-todays-dac-s-with-pcm-redbook-flac-files-what-s-going-on/104832/8)<br>[GitHub](https://github.com/TheAppgineer/roon-extension-tag-mclaren)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-tag-mclaren)|
 
 ### Remote Control
@@ -24,10 +25,6 @@ The tables below show the extensions that are included in the Extension Reposito
 |Griffin Powermate|Roon Labs, LLC|Griffin Powermate USB controller|[GitHub](https://github.com/RoonLabs/roon-extension-powermate)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-powermate)|
 |iPort Surface Mount with Buttons|Roon&nbsp;Labs, LLC|Roon Extension to let the iPort Surface Mount with Buttons control Roon|[GitHub](https://github.com/RoonLabs/roon-extension-iport-sm-buttons)<br>[Docker Hub](https://hub.docker.com/r/theappgineer/roon-extension-iport-sm-buttons)|
 |SpaceNavigator Volume Control|Klaus Engel|A volume control Roon Extension for the SpaceNavigator space mouse|[Roon Labs Community](https://community.roonlabs.com/t/volume-knob-roon-extension-for-3dconnexion-spacemouse-wireless-compact-and-spacenavigator/151919)<br>[GitHub](https://github.com/KlausDEngel/roon-spacenav)<br>[Docker Hub](https://hub.docker.com/r/klausengel/roon-spacenav)|
-
-### Web / Connectivity
-|Extension|Author|Description|References|
-|:--|:--|:--|:--|
 
 ### Entrypoints
 Entrypoints is a collection of Roon extensions that act as an input to your Roon system. Music from input devices like turntables, cd players and phones can be streamed to Roon zones and can use the Roon specific features like DSP.
