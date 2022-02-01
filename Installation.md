@@ -23,6 +23,7 @@ Some devices and distributions come with the Roon Extension Manager already incl
 
 > ℹ️ Read the [DietPi Setup Instructions](https://github.com/TheAppgineer/roon-extension-manager/wiki/DietPi-Setup-Instructions) if DietPi hasn't been setup yet.
 
+> ℹ️ Running the Extension Manager on DietPi requires a Raspberry Pi 2, 3, 4 or Zero 2 W. The original Pi 1 and Zero W are not supported!
 <br>
 
 Installation can be performed via the `dietpi-software` tool. The Roon Extension Manager can be found in the 'Media Systems' group within 'Browse Software'.
