@@ -72,4 +72,5 @@ Not all extensions are included in the Extension Repository. The table below lis
 |Home Assistant|Marcel van der Veldt<br>Greg Dowling|Home Assistant component for Roon|[Roon Labs Community](https://community.roonlabs.com/t/roon-module-for-home-assistant/36186)<br>[Home Assistant](https://www.home-assistant.io/integrations/roon/)|
 |Keyboard Remote|Martin Maisey|Roon Extension to control playback based on key presses|[Roon Labs Community](https://community.roonlabs.com/t/roon-extension-keyboard-remote/30228)<br>[GitHub](https://github.com/mjmaisey/roon-extension-keyboard-remote)|
 |rooExtend|DrCWO|A Raspberry Pi image containing multiple extensions, including rooDial, roo6D, rooUPnP|[Buy](https://rooextend.com/index.html)|
+|RoonCommandLine|Ron Record|The RoonCommandLine package adds a suite of command line tools to your Linux or Mac system|[Roon Labs Community](https://community.roonlabs.com/t/roon-command-line-control-version-2/178731)<br>[GitLab](https://gitlab.com/doctorfree/RoonCommandLine)|
 |Yamaha AVR|statesofpop|A Roon extension to control Yamaha AV receivers|[GitHub](https://github.com/statesofpop/roon-yamaha)|
