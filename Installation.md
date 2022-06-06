@@ -128,7 +128,23 @@ The `docker run` command can be used to create a container from the image. The f
 ```
 docker run -d --network host --restart unless-stopped --name roon-extension-manager --group-add <docker-gid> -v rem_data:/home/node/.rem/ -v /var/run/docker.sock:/var/run/docker.sock -e "TZ=<timezone>" theappgineer/roon-extension-manager:v1.x-standalone
 ```
+The meaning of the options is listed in the table below:
+
+|Option|Value|Description|
+|---|---|---|
+|-d||Run container in background and print container ID|
+|-e|"TZ=&lt;timezone&gt;"|Container timezone|
+|-v|rem_data:/home/node/.rem/|The name of the data volume and the mount point within the container|
+|-v|/var/run/docker.sock:/var/run/docker.sock|The location of the Docker socket and the mount point within the container|
+|--name|roon-extension-manager|The name of the container|
+|--network|host|Use the Docker host network stack|
+|--restart|unless-stopped|Restart the container unless explicitly stopped|
+|--group-add|&lt;docker-gid&gt;|The Docker group ID|
+||theappgineer/roon-extension-manager:v1.x-standalone|The Roon Extension Manager image|
+
 <br>
+
+> ℹ️ Depending on system settings and privileges it might be necessary to run the docker command using sudo.
 
 > ℹ️ As most web interfaces of NASes do not provide all the required option types it might be necessary to create the container with the above command via an ssh connection.
 
