@@ -3,6 +3,7 @@ The Roon Extension Manager can be installed on a variety of systems, this page c
 <br>
 
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/dietpi-logo.jpg" alt="DietPi Logo" width="80px"/>](#dietpi--v72)&ensp;&ensp;&ensp;&ensp;&ensp;
+[<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rooextend-logo.jpg" alt="rooExtend Logo" width="80px"/>](#rooextend--v302)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/linux-logo.png" alt="Linux Logo" width="80px"/>](#linux)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/docker-logo.png" alt="Docker Logo" width="80px"/>](#docker)&ensp;&ensp;&ensp;&ensp;
 [<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/windows10-logo.png" alt="Windows 10 Logo" width="80px"/>](#windows)&ensp;&ensp;&ensp;&ensp;
@@ -61,6 +62,21 @@ An uninstall can be performed via the `dietpi-software` tool or via the command 
 ```shell
 dietpi-software uninstall 86
 ```
+<br>
+
+### [rooExtend](https://rooextend.com/index_en.html) (&ge; v3.0.2)
+
+#### Install
+
+> ℹ️ Read the rooExtend Quick Installation Guide V3.0.x if rooExtend hasn't been setup yet. It can be downloaded from [here](https://drive.google.com/drive/folders/1c72vVpuuVlIWJpB8flVAZlHXmW2KNd1k).
+<br>
+
+After installation you visit [rooextend.local](http://rooextend.local/) where you can enable the Roon Extension Manager at the top of the page.
+
+<img src="https://raw.githubusercontent.com/wiki/TheAppgineer/roon-extension-manager/images/rooextend.png" alt="rooExtend Installation"/>
+<br>
+
+In the event that the Roon Extension Manager needs to be disabled then this can be done from the same page.
 
 ## Linux
 ### Prerequisites
